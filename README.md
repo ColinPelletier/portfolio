@@ -6,7 +6,7 @@ Hi there! Here's my portfolio, presenting my main projects in Data Science up to
 ### **Applied Deep Learning for Aerodynamic Shape Optimization**
 Defined a physics-based benchmark for evaluating generative models for 2D airfoil generation.  
 Implemented, trained and compared **GAN**, **CGAN**, **DDPM** and **DDIM** models.  
-Report available on demand due to an ongoing publication.
+[📄 Report](./reports/2D_Airfoil_Generation.pdf)
 
 ---
 
