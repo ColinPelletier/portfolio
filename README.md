@@ -25,7 +25,7 @@ Due to confidentiality agreements, the code and report cannot be shared publicly
 
 ### **Bias Slayer — Detecting Data Bias in Medical AI** [🔗](https://github.com/JorisMonnet/ml-project-2-la_team)  
 Developed an interactive app demonstrating how dataset bias affects CNNs in medical imaging.  
-Trained CNNs with simulated label leakage and hospital-specific bias, visualized with **Grad-CAM**.  
+Trained CNNs on pneumonia detection, with simulated label leakage and hospital-specific bias, visualized with **Grad-CAM**.  
 [📄 Report](./reports/Medical_Dataset_Bias.pdf)
 
 ---
@@ -39,7 +39,7 @@ Evaluated cross-domain adaptation on protein and single-cell RNA datasets.
 
 ### **Learning Realistic Style Transfer for Landmark Images** [🔗](https://github.com/Katerina5649/pytorch-AdaIN)
 Investigated how different neural style transfer methods capture realism in artistic renderings of landmarks.  
-Used **Stable Diffusion + ControlNet** to compare diffusion-based generation with **AdaIN** style transfer baselines. 
+Used **Stable Diffusion + ControlNet** to compare diffusion-based generation with **AdaIN** style transfer baselines.  
 [📄 Report](./reports/Landmark_Style_Transfer.pdf)
 
 ---
